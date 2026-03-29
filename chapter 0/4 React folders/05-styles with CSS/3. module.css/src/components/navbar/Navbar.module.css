@@ -1,0 +1,33 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#222;
+}
+
+/* logo */
+.logo{
+  color:white;
+  font-size:22px;
+}
+
+/* center links */
+.nav-Center{
+  display:flex;
+  gap:25px;
+}
+
+/* button */
+button{
+  padding:8px 18px;
+  border:none;
+  background:brown;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#0097a7;
+}

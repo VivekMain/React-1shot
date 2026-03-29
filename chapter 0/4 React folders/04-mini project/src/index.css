@@ -1,0 +1,144 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+
+.parent{
+  margin: 20px;
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card{
+  height:300px ;
+  width: 250px;
+  border-radius: 10px;
+  background-color:white ;
+  color: black;
+  position: relative;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 10px 10px 25px rgba(0,0,0,0.15);
+}
+
+
+
+
+/* Top Section */
+
+.top{
+  display: flex;
+  justify-content: space-between;
+}
+.top img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 2px solid lightgrey;
+  
+}
+
+.top button{
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadada;
+  padding: 5px;
+  height: 20px;
+  width: 50px;
+  font-size: 10px;
+  border-radius: 5px;
+  gap: 3px;
+  background-color: transparent;
+  color: #8b8b8b;
+}
+
+
+
+
+
+/* Center Section */
+
+.center{
+  line-height: 1.7;
+}
+
+.center h2{
+  display: inline;
+  font-size:  15px;
+  font-weight: 400;
+}
+
+.center span{
+  font-weight: lighter;
+  font-size: 10px;
+  color: grey;
+}
+.center h3{
+  font-size:18px;
+  font-weight: 500;
+}
+.center h4{
+  font-size: 10px;
+  font-weight: 500;
+  display: inline;
+  border: 2px solid lightgrey;
+  border-radius: 5px;
+  background-color: lightgrey;
+  padding: 2px 5px;
+  margin-right: 5px;
+}
+
+
+
+
+
+
+/* Bottom Section */
+
+
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #d7d7d7ce;
+  padding-top: 15px;
+
+  position: relative;
+}
+
+.bottom button{
+  background-color: rgb(18, 18, 18);
+  color: white;
+  padding: 7px 16px;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  column-width: 600;
+  cursor: pointer;
+}
+
+.bottom h3{
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+.bottom p{
+  font-size: 10px;
+  color: grey;
+  position: absolute;
+  left:0;
+  top: 90%;
+}

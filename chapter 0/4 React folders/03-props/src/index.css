@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fff;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+      background-color: #111;
+
+}
+
+
+
+.card{
+  width: 300px;
+  height: 400px;
+  border: 1px solid white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #222;
+}
+.card img{
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.card h3{
+  margin-top: 20px;
+}
+.card button{
+  height: 40px;
+  width: 120px;
+
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+
+/* Help move all cards after each other    */
+.cardContainer{
+  display: flex;        /* makes cards go side by side */
+  flex-wrap: wrap;      /* moves cards to next line when space ends */
+  gap: 20px;            /* space between cards */
+  padding: 20px;
+}
